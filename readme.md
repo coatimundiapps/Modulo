@@ -89,9 +89,7 @@ applied after a restart.
 ## Contributing
 
 Bug reports and ideas are welcome in
-[Issues](https://github.com/coatimundiapps/Modulo/issues). Pull requests are welcome
-too. Run `make test` before you send one, and keep the user texts translated in every
-language under `po/`.
+[Issues](https://github.com/coatimundiapps/Modulo/issues). 
 
 <p align="center">
   <img src="assets/coatimundi.png" width="300" alt="The Modulo mascot">
