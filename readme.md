@@ -40,7 +40,7 @@ dark theme follows the desktop. Widgets snap to a grid and never overlap.
 - **Translated** into German, English, Spanish, French, Japanese, Portuguese, Thai
   and Simplified Chinese.
 
-## Widgets
+## Widgets (more to come)
 
 | Category | Widgets | Number |
 |---|---|---|
@@ -64,7 +64,7 @@ Download the latest package from the
 [Releases](https://github.com/coatimundiapps/Modulo/releases) page, then run:
 
 ```sh
-sudo apt install ./coati-modulo_0.1.0_all.deb
+sudo apt install ./coati-modulo_****.deb
 ```
 
 Start Modulo from the application menu, or run `coati-modulo`.
