@@ -9,7 +9,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/platform-Deepin%2025%20%2F%20X11-2ea44f" alt="Platform: Deepin 25, X11">
   <img src="https://img.shields.io/badge/python-3.10%2B-3776AB" alt="Python 3.10 or later">
-  <img src="https://img.shields.io/badge/widgets-48-ff69b4" alt="48 widgets">
 </p>
 
 Modulo puts small translucent widgets on the desktop. They show the time, the date,
