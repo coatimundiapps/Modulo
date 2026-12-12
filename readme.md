@@ -24,8 +24,8 @@ dark theme follows the desktop. Widgets snap to a grid and never overlap.
 
 ## Highlights
 
-- **48 widgets** in eight categories: clocks, calendars, notes, weather, hardware,
-  networks and photos.
+- **Widgets** in eight categories: clocks, calendars, notes, weather, hardware,
+  networks and photos. (and more to come)
 - **Real backdrop blur** where KWin can do it, and a captured, blurred desktop
   elsewhere.
 - **One manager window** for the gallery, the shared settings and the about page.
