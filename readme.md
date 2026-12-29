@@ -94,4 +94,4 @@ Bug reports and ideas are welcome in
   <img src="assets/coatimundi.png" width="300" alt="The Modulo mascot">
 </p>
 
-Copyright © 2025 David — [coatimundi.app](https://coatimundi.app/)
+Copyright © 2026 David — [coatimundi.app](https://coatimundi.app/)
